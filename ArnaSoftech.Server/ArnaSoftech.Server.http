@@ -1,0 +1,6 @@
+@ArnaSoftech.Server_HostAddress = http://localhost:5294
+
+GET {{ArnaSoftech.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
